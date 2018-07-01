@@ -7,4 +7,4 @@
     - un script de `start` con el comando que ejecuta el script de vuestro servidor. Heroku ejecutará este script (utilizando `npm run start`) para arrancar vuestro servidor. Mirad el ejemplo en mi `package.json`: https://github.com/dasilvacontin/mogc-2018-2/blob/master/package.json#L7
     - Todo esto tiene que estar pusheado en vuestro repositorio para que funcione, ya que Heroku hace clone de vuestro repositorio para inicializarse / hacer deploy.
 6. Realizad un "Manual Deploy" para comenzar. Cada vez que hagáis push a vuestro repositorio se hará un deploy de forma automática, si habéis hecho el paso 4.
-    - Podéis ver las builds/deploys de vuestra aplicación en la tab de "Activity".
+    - Podéis ver las builds/deploys de vuestra aplicación de Heroku en la tab de "Activity".
